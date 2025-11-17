@@ -1,0 +1,42 @@
+{
+  "sharded": true,
+  "vindexes": {
+    "uuid_hash": {
+      "type": "unicode_loose_md5"
+    }
+  },
+  "tables": {
+    "user": {
+      "column_vindexes": [
+        {
+          "column": "id",
+          "name": "uuid_hash"
+        }
+      ]
+    },
+    "car": {
+      "column_vindexes": [
+        {
+          "column": "id",
+          "name": "uuid_hash"
+        }
+      ]
+    },
+    "booking": {
+      "column_vindexes": [
+        {
+          "column": "car_id",
+          "name": "uuid_hash"
+        }
+      ]
+    },
+    "car_time_slot_lock": {
+      "column_vindexes": [
+        {
+          "column": "car_id",
+          "name": "uuid_hash"
+        }
+      ]
+    }
+  }
+}

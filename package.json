@@ -1,0 +1,44 @@
+{
+  "name": "car-listing-marketplace",
+  "version": "1.0.0",
+  "description": "APIs for a Car Listing Marketplace where any registered user will be able to browse car listings.",
+  "private": true,
+  "scripts": {
+    "start": "node ./src/index.js",
+    "build": "webpack --config webpack.config.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "eslint": "eslint ./src",
+    "eslint-fix": "eslint ./src --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Amila-Rukshan/car-listing-marketplace.git"
+  },
+  "author": "Amila Senadheera",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/Amila-Rukshan/car-listing-marketplace/issues"
+  },
+  "homepage": "https://github.com/Amila-Rukshan/car-listing-marketplace#readme",
+  "devDependencies": {
+    "@babel/core": "^7.23.5",
+    "babel-loader": "^9.1.3",
+    "eslint": "^8.55.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.29.0",
+    "webpack": "^5.89.0",
+    "webpack-cli": "^5.1.4"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "http-status-codes": "^2.3.0",
+    "joi": "^17.11.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "mysql": "^2.18.1",
+    "uuid": "^9.0.1"
+  }
+}

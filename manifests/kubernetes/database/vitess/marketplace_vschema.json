@@ -1,0 +1,8 @@
+{
+    "tables": {
+        "user": {},
+        "car": {},
+        "booking": {},
+        "car_time_slot_lock": {}
+    }
+}
